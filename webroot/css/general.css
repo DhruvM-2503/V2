@@ -1,0 +1,9 @@
+.select2-search--dropdown::after {
+    left: 20px !important;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field {
+    padding-left: 30px !important;
+    padding-right: 10px !important;
+    text-indent: 0 !important;
+}

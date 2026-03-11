@@ -1,0 +1,162 @@
+.panel-flat,
+.panel-flat .panel-body {
+    overflow: visible !important;
+}
+
+.date-field {
+    position: relative;
+}
+
+.date-field .date-icon {
+    position: absolute;
+    right: 19px;
+    top: 38px;
+    font-size: 15px;
+    color: #666;
+    pointer-events: none;
+}
+
+.date-field input {
+    padding-right: 34px;
+}
+
+.empty-state {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.empty-icon-large {
+    font-size: 64px;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: flex-end;
+}
+
+.filter-item {
+    flex: 1 1 200px;
+    min-width: 200px;
+}
+
+.filter-actions {
+    flex: 0 0 auto;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: auto;
+}
+
+.filter-btn {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    height: 36px;
+}
+
+.filter-btn:hover,
+.filter-btn:focus {
+    background-color: #f5f5f5;
+}
+
+.filter-dropdown {
+    width: 320px;
+    padding: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.filter-option {
+    padding: 8px 12px;
+}
+
+.filter-option:hover {
+    background-color: #f5f5f5;
+}
+
+.filter-option .checkbox label,
+.filter-option .radio label {
+    display: block;
+    width: 100%;
+    cursor: pointer;
+}
+
+.filter-search {
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    z-index: 1;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.wide-dropdown {
+    width: 400px;
+}
+
+.filter-options-container {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.filter-footer {
+    padding: 10px;
+    border-top: 1px solid #e5e5e5;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    bottom: 0;
+    background-color: #fff;
+}
+
+.custom-date-range {
+    flex: 2 1 400px;
+}
+
+.custom-date-range .row {
+    margin: 0 -5px;
+}
+
+.custom-date-range [class*="col-"] {
+    padding: 0 5px;
+}
+
+/* Fix for search icon positioning */
+.has-feedback {
+    position: relative;
+}
+
+.has-feedback .form-control {
+    padding-right: 32.5px;
+}
+
+.has-feedback .form-control-feedback {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+    display: block;
+    width: 34px;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    pointer-events: none;
+    color: #999;
+}
+
+/* Ensure the icon is visible in the dropdown */
+.filter-search .has-feedback .form-control-feedback {
+    right: 10px;
+    top: 10px;
+    line-height: 16px;
+    height: 30px;
+}

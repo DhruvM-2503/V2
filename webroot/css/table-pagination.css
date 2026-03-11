@@ -1,0 +1,51 @@
+.table-pagination-wrapper .pagination {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.table-pagination-wrapper .pagination .page-link {
+    min-width: 36px;
+    padding: 7px;
+    text-align: center;
+    border-radius: 3px;
+    border: 1px solid transparent;
+    color: #333;
+    background-color: transparent;
+}
+
+.table-pagination-wrapper .pagination .page-link:hover {
+    background-color: #eceff1;
+    color: #455a64;
+}
+
+.table-pagination-wrapper .pagination .page-item.active .page-link {
+    background-color: #455a64;
+    border-color: #455a64;
+    color: #fff;
+}
+
+.table-pagination-wrapper .pagination .page-item.disabled .page-link {
+    color: #aaa;
+    cursor: not-allowed;
+    background-color: transparent;
+}
+
+.table-pagination-wrapper .pagination .page-link:focus {
+    box-shadow: none;
+}
+
+.table-pagination-divider {
+    margin: 12px 0 10px;
+    border: 0;
+    border-top: 1px solid #e0e0e0;
+}
+
+.datatable-pagination {
+    margin-top: 15px;
+}
+
+.empty-cashbook-state {
+    padding: 20px 0;
+    font-size: 14px;
+}

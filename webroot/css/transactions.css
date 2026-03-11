@@ -1,0 +1,1936 @@
+/* ================= GLOBAL ================= */
+.panel-heading {
+    padding: 15px;
+}
+
+.transactions-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.select2-container--default .select2-selection--single {
+    height: 36px !important;
+}
+.select2-container--default
+    .select2-selection--single
+    .select2-selection__arrow {
+    height: 34px !important;
+}
+
+.select2-container--default
+    .select2-selection--single
+    .select2-selection__rendered {
+    line-height: 20px !important;
+}
+/* ================= HEADER STRUCTURE ================= */
+.transactions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.transactions-header .panel-title {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+/* ================= BUTTONS ================= */
+/* Desktop Buttons */
+.transaction-buttons-desktop {
+    display: flex;
+    flex-shrink: 0;
+}
+
+.transaction-buttons-desktop .btn-group {
+    display: flex;
+    gap: 8px;
+}
+
+.transaction-buttons-desktop .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 16px;
+    font-size: 13px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    min-height: 34px;
+    min-width: 100px;
+}
+
+.transaction-buttons-desktop .btn .btn-text {
+    font-weight: 500;
+}
+
+.transaction-buttons-desktop .btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.transaction-buttons-desktop .btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+.transaction-buttons-desktop .btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.transaction-buttons-desktop .btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+/* Mobile Buttons */
+.transaction-buttons-mobile {
+    display: none;
+    width: 100%;
+}
+
+.transaction-buttons-mobile .btn-group {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+.transaction-buttons-mobile .btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    min-height: 38px;
+}
+
+.transaction-buttons-mobile .btn .btn-text {
+    font-weight: 500;
+}
+
+/* ================= TABLE ================= */
+.balance-cashin {
+    color: #28a745;
+    font-weight: 500;
+}
+
+.balance-cashout {
+    color: #dc3545;
+    font-weight: 500;
+}
+
+/* ================= TOGGLE SWITCH ================= */
+.toggle-switch {
+    width: 90px;
+    height: 36px;
+    position: relative;
+}
+
+.toggle-switch input {
+    display: none;
+}
+
+.toggle-switch label {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #28a745;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+.toggle-text {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+    transition: opacity 0.3s;
+    user-select: none;
+}
+
+.cashin-text {
+    left: 39px;
+}
+
+.cashout-text {
+    right: 35px;
+    opacity: 0;
+}
+
+.toggle-handle {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 30px;
+    height: 30px;
+    background: #fff;
+    border-radius: 50%;
+    transition: left 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-switch input:checked + label {
+    background: #dc3545;
+}
+
+.toggle-switch input:checked + label .toggle-handle {
+    left: calc(100% - 33px);
+}
+
+.toggle-switch input:checked + label .cashin-text {
+    opacity: 0;
+}
+
+.toggle-switch input:checked + label .cashout-text {
+    opacity: 1;
+}
+
+/* ================= FORM VALIDATION ================= */
+.form-control.error {
+    border-color: #dc3545;
+}
+
+.error-text {
+    display: none;
+    color: #dc3545;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    display: block;
+    color: #333;
+}
+
+.btn-import {
+    background-color: #ffffff;
+    color: #333;
+    border: 1px solid #dcdcdc;
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-import:hover {
+    background-color: #f5f5f5;
+    border-color: #cfcfcf;
+}
+
+/* ================= IMPORT PREVIEW MODAL STYLING ================= */
+
+/* Modal Size - Fully Responsive */
+#importPreviewModal .modal-dialog {
+    max-width: 98%;
+    width: 98%;
+    margin: 5px auto;
+    max-height: 95vh;
+}
+
+#importPreviewModal .modal-content {
+    max-height: 95vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+}
+
+#importPreviewModal .modal-header {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e9ecef;
+    flex-shrink: 0;
+}
+
+#importPreviewModal .modal-header .modal-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+#importPreviewModal .modal-body {
+    overflow-y: auto;
+    flex: 1;
+    padding: 10px;
+}
+
+#importPreviewModal .modal-footer {
+    padding: 10px 15px;
+    border-top: 1px solid #e9ecef;
+    flex-shrink: 0;
+}
+
+@media (min-width: 576px) {
+    #importPreviewModal .modal-dialog {
+        max-width: 95%;
+        width: 95%;
+        margin: 10px auto;
+    }
+
+    #importPreviewModal .modal-header {
+        padding: 15px 20px;
+    }
+
+    #importPreviewModal .modal-body {
+        padding: 15px;
+    }
+
+    #importPreviewModal .modal-footer {
+        padding: 12px 20px;
+    }
+}
+
+@media (min-width: 768px) {
+    #importPreviewModal .modal-dialog {
+        max-width: 95%;
+        width: 95%;
+        margin: 1.75rem auto;
+        max-width: 1100px;
+    }
+
+    #importPreviewModal .modal-header .modal-title {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 992px) {
+    #importPreviewModal .modal-dialog {
+        max-width: 1200px;
+    }
+}
+
+/* Summary Header */
+.import-preview-header {
+    background: #f8f9fa;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #dee2e6;
+}
+
+.import-preview-header h5 {
+    margin-top: 0;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 8px;
+    font-size: 15px;
+}
+
+@media (min-width: 576px) {
+    .import-preview-header {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    .import-preview-header h5 {
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+}
+
+.preview-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.stat-box {
+    flex: 1;
+    min-width: 100px;
+    background: white;
+    border-radius: 6px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.stat-label {
+    font-size: 11px;
+    color: #6c757d;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-value {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.stat-value.total-rows {
+    color: #007bff;
+}
+
+.stat-value.valid-rows {
+    color: #28a745;
+}
+
+.stat-value.invalid-rows {
+    color: #dc3545;
+}
+
+@media (min-width: 576px) {
+    .stat-box {
+        padding: 12px;
+        min-width: 120px;
+    }
+
+    .stat-label {
+        font-size: 12px;
+    }
+
+    .stat-value {
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 768px) {
+    .stat-label {
+        font-size: 13px;
+    }
+
+    .stat-value {
+        font-size: 24px;
+    }
+}
+
+.balance-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+}
+
+@media (min-width: 576px) {
+    .balance-info {
+        flex-direction: row;
+        gap: 20px;
+        padding: 15px;
+    }
+}
+
+@media (min-width: 768px) {
+    .balance-info {
+        gap: 30px;
+    }
+}
+
+.balance-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.balance-item span {
+    font-size: 13px;
+    color: #6c757d;
+}
+
+.balance-item strong {
+    font-size: 16px;
+}
+
+@media (min-width: 576px) {
+    .balance-item span {
+        font-size: 14px;
+    }
+
+    .balance-item strong {
+        font-size: 18px;
+    }
+}
+
+.final-balance.positive {
+    color: #28a745;
+}
+
+.final-balance.negative {
+    color: #dc3545;
+}
+
+.row-selection-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #dee2e6;
+}
+
+.select-all-checkbox {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.row-selection-control label {
+    margin: 0;
+    font-weight: 500;
+    color: #495057;
+    font-size: 13px;
+}
+
+/* Table Container */
+#importPreviewTable-container {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (min-width: 768px) {
+    #importPreviewTable-container {
+        max-height: 500px;
+        margin-bottom: 20px;
+    }
+}
+
+/* Table Styling */
+#importPreviewTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 0;
+    min-width: 800px; /* Minimum width for 8 columns */
+}
+
+#importPreviewTable thead th {
+    background-color: #f1f5f9;
+    color: #334155;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #cbd5e1;
+    padding: 8px 6px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    white-space: nowrap;
+}
+
+#importPreviewTable tbody td {
+    padding: 8px 6px;
+    vertical-align: middle;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+@media (min-width: 576px) {
+    #importPreviewTable thead th {
+        font-size: 12px;
+        padding: 10px 8px;
+    }
+
+    #importPreviewTable tbody td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+}
+
+/* Column Widths for 8 columns */
+#importPreviewTable thead th:nth-child(1) {
+    width: 70px;
+} /* Row # */
+#importPreviewTable thead th:nth-child(2) {
+    width: 80px;
+} /* Type */
+#importPreviewTable thead th:nth-child(3) {
+    width: 90px;
+} /* Amount */
+#importPreviewTable thead th:nth-child(4) {
+    width: 90px;
+} /* Balance */
+#importPreviewTable thead th:nth-child(5) {
+    width: 90px;
+} /* Date */
+#importPreviewTable thead th:nth-child(6) {
+    width: 100px;
+} /* Category */
+#importPreviewTable thead th:nth-child(7) {
+    width: 130px;
+} /* Remarks */
+#importPreviewTable thead th:nth-child(8) {
+    width: 90px;
+} /* Status */
+
+@media (min-width: 768px) {
+    #importPreviewTable thead th:nth-child(1) {
+        width: 70px;
+    }
+    #importPreviewTable thead th:nth-child(2) {
+        width: 90px;
+    }
+    #importPreviewTable thead th:nth-child(3) {
+        width: 100px;
+    }
+    #importPreviewTable thead th:nth-child(4) {
+        width: 100px;
+    }
+    #importPreviewTable thead th:nth-child(5) {
+        width: 100px;
+    }
+    #importPreviewTable thead th:nth-child(6) {
+        width: 120px;
+    }
+    #importPreviewTable thead th:nth-child(7) {
+        width: 150px;
+    }
+    #importPreviewTable thead th:nth-child(8) {
+        width: 100px;
+    }
+}
+
+/* Row Styling */
+.valid-row {
+    background-color: #f8fff9;
+    transition: background-color 0.2s;
+}
+
+.valid-row:hover {
+    background-color: #e8f7e8;
+}
+
+.invalid-row {
+    background-color: #fff8f8;
+    color: #dc3545;
+}
+
+.invalid-row:hover {
+    background-color: #ffeaea;
+}
+
+/* Type Badges */
+.type-badge {
+    display: inline-block;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    text-align: center;
+    min-width: 55px;
+    text-transform: uppercase;
+}
+
+.type-cashin {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.type-cashout {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+@media (min-width: 576px) {
+    .type-badge {
+        padding: 4px 8px;
+        font-size: 11px;
+        min-width: 60px;
+    }
+}
+
+/* Amount Styling */
+.amount-cashin {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.amount-cashout {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.transaction-balance {
+    font-weight: 600;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+}
+
+/* Row Selector */
+.row-selector {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.row-checkbox {
+    width: 16px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.row-number {
+    font-weight: 500;
+    color: #495057;
+    font-size: 12px;
+}
+
+.invalid-indicator {
+    color: #dc3545;
+    font-weight: bold;
+    margin-right: 6px;
+    font-size: 14px;
+}
+
+/* Transaction Details */
+.transaction-date {
+    /* font-family: "Courier New", monospace; */
+    font-size: 11px;
+    color: #495057;
+    font-weight: 600;
+}
+
+.transaction-category {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 100px;
+    font-size: 12px;
+    color: #666;
+}
+
+/* NEW: Transaction Remarks */
+.transaction-remarks {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 130px;
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Status Indicators */
+.transaction-status {
+    max-width: 90px;
+}
+
+.error-indicator {
+    display: inline-block;
+    background: #f8d7da;
+    color: #721c24;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: help;
+    border: 1px solid #f5c6cb;
+    max-width: 100%;
+}
+
+.success-indicator {
+    display: inline-block;
+    background: #d4edda;
+    color: #155724;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 500;
+    border: 1px solid #c3e6cb;
+}
+
+/* PDF Error Report Button Styles */
+#downloadErrorReportPdf {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    margin-top: 8px;
+}
+
+#downloadErrorReportPdf:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+#downloadErrorReportPdf i {
+    margin-right: 5px;
+}
+
+.error-report-section .alert {
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+}
+
+.error-report-section .alert i.icon-warning {
+    color: #ffc107;
+}
+
+/* Format Error Modal Styles */
+#formatErrorModal .modal-header.bg-danger {
+    background-color: #f44336 !important;
+}
+
+#formatErrorModal .modal-title.text-white {
+    color: white;
+}
+
+#formatErrorModal code {
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-family: "Courier New", monospace;
+}
+
+#formatErrorModal .panel {
+    margin-bottom: 15px;
+}
+
+#formatErrorModal .panel-heading {
+    padding: 8px 15px;
+}
+
+#formatErrorModal .panel-body {
+    padding: 10px 15px;
+}
+
+#formatErrorModal .alert-sm {
+    padding: 5px 10px;
+    margin-bottom: 5px;
+}
+
+#formatErrorModal .mt-20 {
+    margin-top: 20px;
+}
+
+#formatErrorModal .list-unstyled li {
+    padding: 3px 0;
+    border-bottom: 1px solid #eee;
+}
+
+#formatErrorModal .list-unstyled li:last-child {
+    border-bottom: none;
+}
+
+#formatErrorModal .text-success {
+    color: #4caf50;
+}
+
+/* Bulk Delete Feature Styles */
+.checkbox-column {
+    width: 40px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.checkbox-column input[type="checkbox"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.datetime-header {
+    position: relative;
+    min-width: 120px;
+}
+
+#datetime-header-text,
+.bulk-delete-btn {
+    transition: all 0.2s ease;
+}
+
+.bulk-delete-btn {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+    color: white;
+    padding: 3px 8px;
+    font-size: 12px;
+    border-radius: 3px;
+    white-space: nowrap;
+}
+
+.bulk-delete-btn:hover {
+    background-color: #c9302c;
+    border-color: #ac2925;
+}
+
+.bulk-delete-btn i {
+    margin-right: 3px;
+}
+
+@media (min-width: 576px) {
+    .transaction-date {
+        font-size: 12px;
+    }
+
+    .transaction-category {
+        max-width: 120px;
+        font-size: 12px;
+    }
+
+    .transaction-remarks {
+        max-width: 150px;
+        font-size: 12px;
+    }
+
+    .error-indicator,
+    .success-indicator {
+        font-size: 11px;
+        padding: 3px 6px;
+    }
+}
+
+/* Scrollbar Styling */
+#importPreviewTable-container::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+#importPreviewTable-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+#importPreviewTable-container::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+#importPreviewTable-container::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+@media (min-width: 576px) {
+    #importPreviewTable-container::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+}
+
+/* Confirm Button */
+#confirmPreviewImport {
+    min-width: 120px;
+    transition: all 0.3s;
+    font-size: 14px;
+    padding: 8px 16px;
+}
+
+#confirmPreviewImport.loading {
+    position: relative;
+    color: transparent;
+}
+
+#confirmPreviewImport.loading::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    margin: -9px 0 0 -9px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+#confirmPreviewImport.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (min-width: 576px) {
+    #confirmPreviewImport {
+        min-width: 150px;
+        padding: 10px 20px;
+    }
+}
+
+/* Loading State */
+.loading-btn {
+    position: relative;
+    padding-left: 35px;
+}
+
+.loading-btn::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    margin-top: -7px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+/* Animation */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+/* Desktop: >1024px */
+@media (min-width: 1024px) {
+    .transaction-buttons-desktop {
+        display: flex;
+    }
+
+    .transaction-buttons-mobile {
+        display: none;
+    }
+}
+
+/* Tablet: 768px - 1023px */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .transactions-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .transaction-buttons-desktop {
+        display: none;
+    }
+
+    .transaction-buttons-mobile {
+        display: flex;
+        margin-top: 10px;
+    }
+
+    .transaction-buttons-mobile .btn-group {
+        flex-direction: row;
+    }
+}
+
+/* Mobile: <768px */
+@media (max-width: 767px) {
+    .transactions-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .transactions-header .panel-title {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .transaction-buttons-desktop {
+        display: none;
+    }
+
+    .transaction-buttons-mobile {
+        display: flex;
+        margin-top: 10px;
+    }
+
+    .transaction-buttons-mobile .btn-group {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .cashbook-label-wrapper {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Toggle switch adjustments for mobile */
+    .toggle-switch {
+        width: 100px;
+        height: 40px;
+        margin: 0 auto;
+    }
+
+    .toggle-handle {
+        width: 34px;
+        height: 34px;
+        top: 3px;
+        left: 3px;
+    }
+
+    .toggle-switch input:checked + label .toggle-handle {
+        left: calc(100% - 37px);
+    }
+
+    .cashin-text {
+        left: 47px;
+    }
+
+    .cashout-text {
+        right: 47px;
+    }
+
+    /* Import Preview specific mobile styles */
+    #importPreviewModal .modal-dialog {
+        margin: 2px;
+        width: calc(100% - 4px);
+    }
+}
+
+/* Small Mobile: <480px */
+@media (max-width: 480px) {
+    .transactions-header .panel-title {
+        font-size: 16px;
+    }
+
+    .cashbook-label {
+        font-size: 13px;
+    }
+
+    .transaction-buttons-mobile .btn {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .toggle-switch {
+        width: 100px;
+        height: 40px;
+    }
+
+    .toggle-text {
+        font-size: 12px;
+    }
+
+    .toggle-handle {
+        width: 34px;
+        height: 34px;
+    }
+
+    .toggle-switch input:checked + label .toggle-handle {
+        left: calc(100% - 37px);
+    }
+
+    /* Import Preview ultra-small mobile */
+    #importPreviewTable {
+        min-width: 750px;
+    }
+
+    .import-preview-header {
+        padding: 10px;
+    }
+
+    .import-preview-header h5 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .preview-stats {
+        gap: 8px;
+    }
+
+    .stat-box {
+        padding: 8px;
+        min-width: 90px;
+    }
+
+    .stat-label {
+        font-size: 10px;
+    }
+
+    .stat-value {
+        font-size: 18px;
+    }
+
+    .balance-info {
+        padding: 10px;
+    }
+
+    .balance-item span {
+        font-size: 12px;
+    }
+
+    .balance-item strong {
+        font-size: 15px;
+    }
+
+    .row-selection-control {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    #confirmPreviewImport {
+        width: 100%;
+        margin-top: 8px;
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+
+/* Extra Small Mobile: <360px */
+@media (max-width: 360px) {
+    #importPreviewTable {
+        min-width: 700px;
+    }
+
+    .import-preview-header h5 {
+        font-size: 13px;
+    }
+
+    .stat-box {
+        min-width: 80px;
+        padding: 6px;
+    }
+
+    .stat-label {
+        font-size: 9px;
+    }
+
+    .stat-value {
+        font-size: 16px;
+    }
+}
+
+/* Export functionality */
+
+/* ================= EXPORT BUTTONS ================= */
+
+/* Desktop Export Button */
+.transaction-buttons-desktop .btn-info {
+    background-color: #1c84c6 !important;
+    border-color: #1c84c6 !important;
+    min-width: 90px;
+}
+
+.transaction-buttons-desktop .btn-info:hover {
+    background-color: #1a7bb9 !important;
+    border-color: #1a7bb9 !important;
+}
+
+.transaction-buttons-desktop .btn-info .btn-text {
+    color: white;
+    font-weight: 500;
+}
+
+/* Mobile Export Button */
+.transaction-buttons-mobile .btn-info {
+    background-color: #1c84c6 !important;
+    border-color: #1c84c6 !important;
+}
+
+.transaction-buttons-mobile .btn-info:hover {
+    background-color: #1a7bb9 !important;
+    border-color: #1a7bb9 !important;
+}
+
+.transaction-buttons-mobile .btn-info .btn-text {
+    color: white;
+    font-weight: 500;
+}
+
+/* Button icons */
+.btn-info i.icon-download {
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+/* ================= EXPORT MODAL STYLING ================= */
+
+#exportTransactionsModal .modal-dialog {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+#exportTransactionsModal .modal-content {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e5e5;
+}
+
+/* Modal Header */
+#exportTransactionsModal .modal-header {
+    background: linear-gradient(135deg, #1c84c6 0%, #1a7bb9 100%);
+    color: white;
+    padding: 15px 20px;
+    border-bottom: none;
+}
+
+#exportTransactionsModal .modal-header .modal-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#exportTransactionsModal .modal-header .modal-title:before {
+    content: "\e9c5"; /* download icon */
+    font-family: "icomoon";
+    font-size: 14px;
+}
+
+#exportTransactionsModal .modal-header .close {
+    color: white;
+    opacity: 0.8;
+    text-shadow: none;
+    font-size: 20px;
+    margin-top: -5px;
+}
+
+#exportTransactionsModal .modal-header .close:hover {
+    opacity: 1;
+}
+
+/* Modal Body */
+#exportTransactionsModal .modal-body {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+/* Form Group Styling */
+#exportTransactionsModal .form-group {
+    margin-bottom: 20px;
+}
+
+#exportTransactionsModal .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#exportTransactionsModal .form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #f8f9fa;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+#exportTransactionsModal .form-control:focus {
+    border-color: #1c84c6;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(28, 132, 198, 0.1);
+    outline: none;
+}
+
+#exportTransactionsModal .form-control:disabled {
+    background-color: #e9ecef;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+/* Info Box Styling */
+#exportTransactionsModal .alert-info {
+    background-color: #e7f2fa;
+    border: 1px solid #b8d4e7;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 0;
+}
+
+#exportTransactionsModal .alert-info i.icon-info3 {
+    color: #1c84c6;
+    font-size: 16px;
+    margin-right: 8px;
+    float: left;
+    margin-top: 2px;
+}
+
+#exportTransactionsModal .alert-info strong {
+    color: #1c84c6;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+#exportTransactionsModal .alert-info ul {
+    margin: 0;
+    padding-left: 20px;
+    clear: both;
+}
+
+#exportTransactionsModal .alert-info li {
+    color: #31708f;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+    position: relative;
+    padding-left: 5px;
+}
+
+#exportTransactionsModal .alert-info li:before {
+    content: "•";
+    color: #1c84c6;
+    position: absolute;
+    left: -15px;
+    font-weight: bold;
+}
+
+#exportTransactionsModal .alert-info li:last-child {
+    margin-bottom: 0;
+}
+
+/* Modal Footer */
+#exportTransactionsModal .modal-footer {
+    padding: 15px 20px;
+    background-color: #f5f5f5;
+    border-top: 1px solid #e5e5e5;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+#exportTransactionsModal .modal-footer .btn {
+    min-width: 100px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+#exportTransactionsModal .modal-footer .btn-default {
+    background-color: white;
+    border: 1px solid #dcdcdc;
+    color: #333;
+}
+
+#exportTransactionsModal .modal-footer .btn-default:hover {
+    background-color: #f8f8f8;
+    border-color: #ccc;
+}
+
+#exportTransactionsModal .modal-footer .btn-info {
+    background-color: #1c84c6;
+    border-color: #1c84c6;
+    color: white;
+}
+
+#exportTransactionsModal .modal-footer .btn-info:hover {
+    background-color: #1a7bb9;
+    border-color: #1870a8;
+}
+
+#exportTransactionsModal .modal-footer .btn-info:disabled {
+    background-color: #8bc0e4;
+    border-color: #8bc0e4;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#exportTransactionsModal .modal-footer .btn-info.loading {
+    position: relative;
+    color: transparent;
+}
+
+#exportTransactionsModal .modal-footer .btn-info.loading:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+#exportTransactionsModal .modal-footer .btn-info i.icon-download {
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+/* ================= RESPONSIVE EXPORT MODAL ================= */
+
+/* Tablet: 768px - 1023px */
+@media (max-width: 1023px) and (min-width: 768px) {
+    #exportTransactionsModal .modal-dialog {
+        max-width: 450px;
+        margin: 20px auto;
+    }
+
+    #exportTransactionsModal .modal-body {
+        padding: 18px;
+    }
+
+    #exportTransactionsModal .modal-footer {
+        padding: 12px 18px;
+    }
+}
+
+/* Mobile: <768px */
+@media (max-width: 767px) {
+    #exportTransactionsModal .modal-dialog {
+        max-width: 95%;
+        margin: 10px auto;
+    }
+
+    #exportTransactionsModal .modal-content {
+        margin: 0 5px;
+    }
+
+    #exportTransactionsModal .modal-header {
+        padding: 12px 15px;
+    }
+
+    #exportTransactionsModal .modal-header .modal-title {
+        font-size: 15px;
+    }
+
+    #exportTransactionsModal .modal-body {
+        padding: 15px;
+    }
+
+    #exportTransactionsModal .form-group {
+        margin-bottom: 15px;
+    }
+
+    #exportTransactionsModal .alert-info {
+        padding: 12px;
+    }
+
+    #exportTransactionsModal .alert-info li {
+        font-size: 12px;
+    }
+
+    #exportTransactionsModal .modal-footer {
+        padding: 10px 15px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    #exportTransactionsModal .modal-footer .btn {
+        width: 100%;
+        min-width: auto;
+        padding: 10px;
+    }
+
+    .transaction-buttons-mobile .btn-info {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+/* Small Mobile: <480px */
+@media (max-width: 480px) {
+    #exportTransactionsModal .modal-header {
+        padding: 10px 12px;
+    }
+
+    #exportTransactionsModal .modal-header .modal-title {
+        font-size: 14px;
+    }
+
+    #exportTransactionsModal .modal-body {
+        padding: 12px;
+    }
+
+    #exportTransactionsModal .form-group label {
+        font-size: 12px;
+    }
+
+    #exportTransactionsModal .form-control {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    #exportTransactionsModal .alert-info {
+        padding: 10px;
+    }
+
+    #exportTransactionsModal .alert-info strong {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+
+    #exportTransactionsModal .alert-info li {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .transaction-buttons-mobile .btn-info {
+        padding: 8px 8px;
+        font-size: 12px;
+    }
+
+    .transaction-buttons-mobile .btn-info i.icon-download {
+        font-size: 11px;
+        margin-right: 3px;
+    }
+}
+
+/* Extra Small Mobile: <360px */
+@media (max-width: 360px) {
+    #exportTransactionsModal .modal-dialog {
+        max-width: 100%;
+        margin: 5px;
+    }
+
+    #exportTransactionsModal .modal-content {
+        margin: 0;
+    }
+
+    .transaction-buttons-mobile .btn-info .btn-text {
+        display: none;
+    }
+
+    .transaction-buttons-mobile .btn-info i.icon-download {
+        margin: 0;
+        font-size: 13px;
+    }
+}
+
+/* ================= EXPORT BUTTON STATES ================= */
+
+/* Button group adjustments for export button */
+.transaction-buttons-desktop .btn-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Ensure consistent button heights */
+.transaction-buttons-desktop .btn,
+.transaction-buttons-mobile .btn {
+    height: 34px;
+    line-height: 1;
+}
+
+/* Export button active state */
+.btn-info:active,
+.btn-info.active {
+    background-color: #176fa9 !important;
+    border-color: #176fa9 !important;
+    transform: translateY(1px);
+}
+
+/* Export button focus state */
+.btn-info:focus {
+    box-shadow: 0 0 0 3px rgba(28, 132, 198, 0.25);
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Export success animation */
+.export-success {
+    animation: pulseSuccess 1.5s ease-in-out;
+}
+
+@keyframes pulseSuccess {
+    0% {
+        background-color: #1c84c6;
+    }
+    50% {
+        background-color: #28a745;
+    }
+    100% {
+        background-color: #1c84c6;
+    }
+}
+
+/* ================= HOVER EFFECTS ================= */
+
+#exportTransactionsModal .modal-content {
+    transition: transform 0.3s ease;
+}
+
+#exportTransactionsModal .modal-content:hover {
+    transform: translateY(-2px);
+}
+
+#exportTransactionsModal .btn-info:hover i.icon-download {
+    animation: bounceDown 0.5s ease;
+}
+
+@keyframes bounceDown {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(2px);
+    }
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+#exportTransactionsModal .form-control:focus,
+#exportTransactionsModal .btn:focus {
+    outline: 2px solid #1c84c6;
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    #exportTransactionsModal .modal-header {
+        background: #1c84c6;
+        border: 2px solid white;
+    }
+
+    #exportTransactionsModal .alert-info {
+        border: 2px solid #1c84c6;
+    }
+
+    .btn-info {
+        border: 2px solid white;
+    }
+}
+
+/* ================= PRINT STYLES ================= */
+
+@media print {
+    #exportTransactionsModal {
+        display: none !important;
+    }
+}
+
+/* ================= CASHBOOK ACTIONS ONLY ================= */
+.cashbook-actions-only {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.cashbook-actions-only .cashbook-label-wrapper {
+    flex-shrink: 0;
+}
+
+.cashbook-actions-only .cashbook-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    white-space: nowrap;
+}
+
+.cashbook-actions-only .cashbook-name-wrapper {
+    flex: 0 1 auto;
+}
+
+.cashbook-actions-only .cashbook-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1c84c6;
+    padding: 5px 10px;
+    background-color: #f0f7ff;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.cashbook-actions-only .cashbook-actions-wrapper {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* Remove any cashbook dropdown styles */
+.desktop-cashbook-dropdown,
+.mobile-cashbook-dropdown,
+.cashbook-dropdown-wrapper,
+.cashbook-filter-row {
+    display: none !important;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .cashbook-actions-only {
+        flex-wrap: wrap;
+    }
+
+    .cashbook-actions-only .cashbook-name-wrapper {
+        width: auto;
+    }
+
+    .cashbook-actions-only .cashbook-actions-wrapper {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .cashbook-actions-only .btn-group {
+        width: 100%;
+    }
+
+    .cashbook-actions-only .dropdown-toggle {
+        width: 100%;
+        text-align: left;
+    }
+}
+
+/* ================= FIXED SETTINGS DROPDOWN ================= */
+/* ADD THIS ENTIRE SECTION AT THE BOTTOM OF transactions-new.css */
+
+/* Fix dropdown container positioning */
+.settings-dropdown {
+    position: relative !important;
+    display: inline-block !important;
+}
+
+/* Fix dropdown menu - ensures it appears and is properly positioned */
+.settings-dropdown .dropdown-menu {
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: auto !important;
+    float: left !important;
+    min-width: 220px !important;
+    padding: 5px 0 !important;
+    margin: 2px 0 0 !important;
+    font-size: 13px !important;
+    text-align: left !important;
+    list-style: none !important;
+    background-color: #fff !important;
+    background-clip: padding-box !important;
+    border: 1px solid #ccc !important;
+    border: 1px solid rgba(0, 0, 0, 0.15) !important;
+    border-radius: 4px !important;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175) !important;
+    z-index: 9999 !important; /* Higher z-index to ensure it appears above everything */
+    display: none !important;
+}
+
+/* Show dropdown when open */
+.settings-dropdown.open .dropdown-menu,
+.settings-dropdown .open .dropdown-menu {
+    display: block !important;
+}
+
+/* Fix dropdown menu items - force flex layout for proper icon alignment */
+.settings-dropdown .dropdown-menu li {
+    display: block !important;
+    width: 100% !important;
+}
+
+.settings-dropdown .dropdown-menu li a {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important; /* Space between icon and text */
+    padding: 10px 20px !important;
+    clear: both !important;
+    font-weight: normal !important;
+    line-height: 1.5 !important;
+    color: #333 !important;
+    white-space: nowrap !important;
+    text-decoration: none !important;
+    width: 100% !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+/* Fix icons - perfectly centered in the menu item */
+.settings-dropdown .dropdown-menu li a i {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 18px !important;
+    height: 18px !important;
+    /* margin: 0 !important; */
+    margin-right: 6px !important; /* Space between icon and text */
+    padding: 0 !important;
+    font-size: 15px !important;
+    color: #555 !important;
+    flex-shrink: 0 !important;
+    text-align: center !important;
+}
+
+/* Fix text alignment */
+.settings-dropdown .dropdown-menu li a span,
+.settings-dropdown .dropdown-menu li a {
+    flex: 0 1 auto !important;
+    display: inline-block !important;
+}
+
+/* Hover state */
+.settings-dropdown .dropdown-menu li a:hover {
+    background-color: #f5f5f5 !important;
+    color: #262626 !important;
+    text-decoration: none !important;
+}
+
+/* Danger/Delete option styling */
+.settings-dropdown .dropdown-menu li a.text-danger {
+    color: #d9534f !important;
+}
+
+.settings-dropdown .dropdown-menu li a.text-danger i {
+    color: #d9534f !important;
+}
+
+.settings-dropdown .dropdown-menu li a.text-danger:hover {
+    background-color: #f2dede !important;
+    color: #c9302c !important;
+}
+
+.settings-dropdown .dropdown-menu li a.text-danger:hover i {
+    color: #c9302c !important;
+}
+
+/* Divider styling */
+.settings-dropdown .dropdown-menu .divider {
+    height: 1px !important;
+    margin: 9px 0 !important;
+    overflow: hidden !important;
+    background-color: #e5e5e5 !important;
+    display: block !important;
+}
+
+/* Ensure dropdown is visible on mobile */
+@media (max-width: 767px) {
+    .settings-dropdown .dropdown-menu {
+        position: absolute !important;
+        min-width: 200px !important;
+        left: auto !important;
+        right: 0 !important; /* Align to right on mobile for better visibility */
+    }
+
+    .settings-dropdown .dropdown-menu li a {
+        padding: 12px 20px !important;
+        font-size: 14px !important;
+    }
+}

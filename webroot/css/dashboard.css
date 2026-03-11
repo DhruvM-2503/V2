@@ -1,0 +1,217 @@
+/* === FIX GRID BREAKING AT 1024 & TABLET (BOOTSTRAP 3.3.5 + LIMITLESS) === */
+
+.dashboard-stats .stat-card {
+    float: left;
+}
+
+/* Laptop 1024px → 3 cards */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .dashboard-stats .stat-card {
+        width: 33.33333333%;
+    }
+}
+
+/* Tablet → 2 cards */
+@media (min-width: 768px) and (max-width: 991px) {
+    .dashboard-stats .stat-card {
+        width: 50%;
+    }
+}
+
+/* Mobile → full width */
+@media (max-width: 767px) {
+    .dashboard-stats .stat-card {
+        width: 100%;
+    }
+}
+
+/* Prevent media object from forcing width */
+.dashboard-stats .media,
+.dashboard-stats .media-body {
+    width: auto;
+}
+
+/* ================= FILTER BAR FIXES ================= */
+
+.dashboard-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* spacing between date fields & button */
+.dashboard-filters .col-sm-5,
+.dashboard-filters .col-sm-2 {
+    margin-bottom: 10px;
+}
+
+/* Tablet & below: stack nicely */
+@media (max-width: 991px) {
+    .dashboard-filters {
+        display: block;
+    }
+
+    .dashboard-filters .col-sm-5,
+    .dashboard-filters .col-sm-2 {
+        width: 100%;
+    }
+
+    .dashboard-filters button,
+    .dashboard-filters .btn {
+        width: 100%;
+    }
+}
+
+/* ================= CHARTS SECTION ================= */
+
+.dashboard-charts {
+    margin-top: 30px;
+}
+
+.dashboard-charts .panel-body {
+    min-height: 260px;
+}
+
+.panel-title {
+    margin-bottom: 6px;
+}
+
+/* Tablet & mobile spacing between charts */
+@media (max-width: 991px) {
+    .dashboard-charts .panel {
+        margin-bottom: 20px;
+    }
+}
+
+/* Make ALL charts full width on large screens
+   (since Category chart is full width) */
+@media (min-width: 1200px) {
+    .dashboard-charts .col-md-6,
+    .dashboard-charts .col-md-4 {
+        width: 100%;
+    }
+}
+
+.chart-placeholder {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .dashboard-filters .btn {
+        padding-left: 10px;
+        padding-right: 34px;
+        text-align: center;
+        white-space: nowrap;
+    }
+}
+
+/* For reports */
+/* === FIX GRID BREAKING AT 1024 & TABLET (BOOTSTRAP 3.3.5 + LIMITLESS) === */
+.dashboard-stats .stat-card {
+    float: left;
+}
+
+/* Laptop 1024px → 3 cards */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .dashboard-stats .stat-card {
+        width: 33.33333333%;
+    }
+}
+
+/* Tablet → 2 cards */
+@media (min-width: 768px) and (max-width: 991px) {
+    .dashboard-stats .stat-card {
+        width: 50%;
+    }
+}
+
+/* Mobile → full width */
+@media (max-width: 767px) {
+    .dashboard-stats .stat-card {
+        width: 100%;
+    }
+}
+
+/* Prevent media object from forcing width */
+.dashboard-stats .media,
+.dashboard-stats .media-body {
+    width: auto;
+}
+
+/* ================= FILTER BAR FIXES ================= */
+.dashboard-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* spacing between date fields & button */
+.dashboard-filters .col-sm-5,
+.dashboard-filters .col-sm-2 {
+    margin-bottom: 10px;
+}
+
+/* Tablet & below: stack nicely */
+@media (max-width: 991px) {
+    .dashboard-filters {
+        display: block;
+    }
+
+    .dashboard-filters .col-sm-5,
+    .dashboard-filters .col-sm-2 {
+        width: 100%;
+    }
+
+    .dashboard-filters button,
+    .dashboard-filters .btn {
+        width: 100%;
+    }
+}
+
+/* ================= CHARTS SECTION ================= */
+.dashboard-charts {
+    margin-top: 30px;
+}
+
+.dashboard-charts .panel-body {
+    min-height: 260px;
+}
+
+.panel-title {
+    margin-bottom: 6px;
+}
+
+/* Tablet & mobile spacing between charts */
+@media (max-width: 991px) {
+    .dashboard-charts .panel {
+        margin-bottom: 20px;
+    }
+}
+
+/* Make ALL charts full width on large screens */
+@media (min-width: 1200px) {
+    .dashboard-charts .col-md-6,
+    .dashboard-charts .col-md-4 {
+        width: 100%;
+    }
+}
+
+.chart-placeholder {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fix filter button text on 1024px laptops */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .dashboard-filters .btn {
+        padding-left: 10px;
+        padding-right: 34px;
+        text-align: center;
+        white-space: nowrap;
+    }
+}
